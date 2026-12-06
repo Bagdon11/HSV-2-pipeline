@@ -1,0 +1,6 @@
+# Core pipeline runs dependency-free; these are optional extras.
+# EVO 2 requires a CUDA-capable NVIDIA GPU — see README.
+# evo2            # Arc Institute EVO 2 (install from GitHub: ArcInstitute/evo2)
+pyyaml>=6.0       # config files
+biopython>=1.83   # phase 2b conservation alignments
+pytest>=8.0       # tests

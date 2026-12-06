@@ -1,0 +1,27 @@
+# EVO 2 model settings
+#
+# Hardware reality (2026-11-02): this machine has an RTX 5070 Laptop (8 GB).
+#   evo2_1b_base  ~2.5 GB bf16  -> runs locally in WSL2 (/opt/evo2-env)
+#   evo2_7b       ~15 GB bf16   -> needs a cloud GPU (>=24 GB VRAM)
+#   evo2_40b      ~80 GB        -> cloud only (A100/H100)
+# Use evo2_1b_base for local development; re-run with evo2_7b on cloud GPU
+# before any dossier claims. Dry-run rows are tagged 'evo2-dryrun'.
+model_name: evo2_1b_base
+device: cuda
+
+scoring:
+  window_bp: 8192          # context window per region evaluation
+  mutation_scan: true
+
+generation:
+  n_tokens: 4096
+  temperature: 1.0
+  top_k: 4
+
+ranking:
+  weights:
+    hsv_repression: 1.0
+    human_offtarget: 1.5    # safety weighted above efficacy
+    neuronal_toxicity: 1.5
+    escape_probability: 1.0
+    manufacturability: 0.5

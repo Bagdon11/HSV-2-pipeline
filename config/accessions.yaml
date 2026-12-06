@@ -1,0 +1,104 @@
+# Phase 1 input: accessions and state labels.
+#
+# state_label ∈ latent | lytic | reactivation-competent | replication-defective
+#             | wildtype | outgroup | unknown
+#
+# Labelling rules (enforced by review, not by code):
+#   * A state label is a property of the strain/sample, documented in the
+#     `evidence` field — never guessed from the sequence alone.
+#   * Circulating/clinical isolates with no engineered defect → 'wildtype'.
+#   * Engineered mutants → 'replication-defective' (or the relevant class).
+#   * Lab reference strains with no documented state phenotype → 'unknown'.
+#   * HSV-1 comparators → 'outgroup'.
+#
+# All accessions verified against NCBI nuccore (esearch, 2026-11-02).
+
+references:
+  - accession: NC_001798.2
+    species: HSV-2
+    isolate: HG52
+    state_label: unknown
+    evidence: "Attenuated laboratory strain, less virulent than clinical isolates (PMID 24503076); the sequenced stock has no single canonical state label."
+    pmids: [24503076, 34170814]
+  - accession: NC_001806.2
+    species: HSV-1
+    isolate: "17"
+    state_label: outgroup
+    evidence: "HSV-1 reference strain; comparative outgroup for cross-species conservation."
+
+extra_isolates:
+  # --- HSV-2 lab strains -------------------------------------------------
+  - accession: OM370995.1
+    species: HSV-2
+    isolate: G
+    state_label: reactivation-competent
+    evidence: "Wild-type strain G is the standard guinea-pig genital challenge virus; attenuated vaccine derivatives (AD472, RAV 9395) required engineered gene deletions, confirming the parent is fully replication- and reactivation-competent (PMID 15950327, 9592996)."
+    pmids: [15950327, 9592996, 35336943]
+  - accession: MK855052.1
+    species: HSV-2
+    isolate: MS
+    state_label: reactivation-competent
+    evidence: "Strain MS establishes ganglionic infection in mouse dorsal root ganglia, the latency reservoir (PMID 8387099); standard lab strain in murine genital/recurrence models."
+    pmids: [8387099, 20167236]
+  - accession: KF781518.1
+    species: HSV-2
+    isolate: SD90e
+    state_label: wildtype
+    evidence: "Low-passage clinical isolate with plaque-purified derivative SD90-3P; NOT attenuated — corrected 2026-11-02 per PMID 24503076."
+    pmids: [24503076, 34170814]
+
+  # --- HSV-2 clinical isolates (circulating = wildtype) -------------------
+  - accession: MN187895.1
+    species: HSV-2
+    isolate: HJ12
+    state_label: wildtype
+  - accession: KY922726.1
+    species: HSV-2
+    isolate: HSV2-H12212
+    state_label: wildtype
+  - accession: KY922725.1
+    species: HSV-2
+    isolate: HSV2-H12211
+    state_label: wildtype
+  - accession: KY922721.1
+    species: HSV-2
+    isolate: HSV2-H1227
+    state_label: wildtype
+  - accession: KY922720.1
+    species: HSV-2
+    isolate: HSV2-H1226
+    state_label: wildtype
+  - accession: MF564037.1
+    species: HSV-2
+    isolate: sample-19
+    state_label: wildtype
+  - accession: MF564036.1
+    species: HSV-2
+    isolate: sample-16
+    state_label: wildtype
+  - accession: MF564035.1
+    species: HSV-2
+    isolate: sample-14
+    state_label: wildtype
+  - accession: MF564034.1
+    species: HSV-2
+    isolate: sample-08
+    state_label: wildtype
+  - accession: PZ135825.1
+    species: HSV-2
+    isolate: 51-SV_uncultured
+    state_label: wildtype
+    notes: "Direct-from-sample (uncultured) sequencing — avoids culture-passage artefacts."
+
+  # --- HSV-1 comparators ---------------------------------------------------
+  - accession: MN159383.1
+    species: HSV-1
+    isolate: Sc16
+    state_label: outgroup
+    evidence: "Early low-passage clinical isolate; common HSV-1 comparator."
+  - accession: PX763612.1
+    species: HSV-1
+    isolate: GFP-McKrae_v27
+    state_label: outgroup
+    evidence: "Engineered McKrae derivative; McKrae background is the canonical HSV-1 reactivation-competent strain."
+    notes: "GFP-tagged engineered clone — excluded from conservation statistics; kept as reactivation-model reference."

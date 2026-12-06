@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/*.fasta
+data/raw/*.gb
+data/processed/
+data/reference/hg38/
+db/*.db
+db/*.db-journal
+docs/dossier.md
+*.log
+.venv/

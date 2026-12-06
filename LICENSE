@@ -1,0 +1,39 @@
+HSV-2 Latency-Control Research Platform
+=======================================
+
+This work — the pipeline, datasets curation, design dossier, and associated
+documentation — is dedicated to open, non-proprietary research use.
+
+Rationale (from the project owner): this project exists to push a therapeutic
+concept for HSV-2 latency into the open so that it cannot be captured and
+priced out of reach of the people who need it.
+
+Terms
+-----
+
+1. **Open access**: anyone may use, copy, modify, and build upon this work,
+   including for commercial purposes, subject to the conditions below.
+
+2. **Open copyleft for derivatives**: any derivative work (including
+   improved designs, pipelines, or therapeutic constructs derived from the
+   dossier) must be made publicly available under these same terms,
+   including publication of methods and results in an accessible form.
+
+3. **No exclusive enclosure**: no party may assert exclusive rights (patent
+   or otherwise) that would prevent others from using, studying, or
+   developing this work or derivatives of it. Defensive patents filed
+   solely to prevent such enclosure, with free licenses to all, are
+   consistent with this clause.
+
+4. **Attribution**: retain a reference to this repository and its design
+   dossier in derivative works.
+
+5. **No warranty**: this is a computational research package. Nothing here
+   is medical advice, a clinical product, or a claim of therapeutic
+   efficacy. Any experimental use is subject to institutional biosafety
+   and ethics review.
+
+Why these terms: the owner has stated they do not seek accolades or
+commercial return, and explicitly does not want any actor to be able to
+enclose the work and charge "stupid sums" for access. Open copyleft is the
+standard mechanism for that goal.
