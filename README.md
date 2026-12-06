@@ -8,6 +8,14 @@ locks** against HSV-2 reactivation, built around the EVO 2 genomic
 foundation model. All state lives in `db/hsv2.db`; all outputs are
 reproducible from the `runs` provenance table.
 
+## Start here
+
+- [Visual summary (PDF)](docs/HSV-2_visual_summary.pdf) - quick, visual
+  overview of the project
+- [Project summary](docs/project_summary.md) - key findings and limitations
+- [Target and promoter figures (PDF)](docs/HSV-2_target_promoters_figure.pdf)
+- [Delivery memo](docs/delivery.md) - replication-defective HSV delivery concept
+
 ## Phase 1 dataset (current)
 
 17 complete genomes, all fetched from NCBI with GenBank records retained for
